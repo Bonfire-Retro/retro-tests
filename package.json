@@ -10,5 +10,6 @@
   "devDependencies": {
     "@playwright/test": "^1.52.0",
     "dotenv": "^16.4.0"
-  }
+  },
+  "packageManager": "pnpm@12.23.0"
 }
