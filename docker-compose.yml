@@ -34,6 +34,7 @@ services:
 
   api:
     image: ${RETRO_API_IMAGE:-retro-api:latest}
+    platform: linux/amd64
     ports:
       - "${API_PORT:-8080}:8080"
     environment:
@@ -45,6 +46,7 @@ services:
 
   ui:
     image: ${RETRO_UI_IMAGE:-ghcr.io/bonfire-retro/retro-ui:latest}
+    platform: linux/amd64
     ports:
       - "${UI_PORT:-3000}:80"
     environment:
