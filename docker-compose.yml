@@ -33,7 +33,7 @@ services:
       retries: 10
 
   api:
-    image: ${RETRO_API_IMAGE:-retro-api:latest}
+    image: ${RETRO_API_IMAGE:-ghcr.io/bonfire-retro/retro-api:latest}
     platform: linux/amd64
     ports:
       - "${API_PORT:-8080}:8080"
